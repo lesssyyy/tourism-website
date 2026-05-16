@@ -8,7 +8,7 @@
 						</div>
 							
 						<div class="footerText">
-							CUSAT, Cochin, <br> Kerala, India
+							Hinunangan, So. Leyte <br> Philippines
 						</div>
 				
 						<div class="footerText">
@@ -53,7 +53,7 @@
 					<div class="col-sm-12">
 					<div class="copyrightContainer">
 						<div class="copyright">
-						Copyright &copy; 2021 Alisha Anand
+						Copyright &copy; 2026 Lester Emuslan
 						</div>
 					</div>
 					</div>

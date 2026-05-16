@@ -53,8 +53,8 @@
 				
 				<form action="loginAction.php" method="POST">
 					
-					<label for="username">Username:</label>
-					<input type="text" class="input" name="username" placeholder="Enter username here" required>
+					<label for="username">Email:</label>
+					<input type="text" class="input" name="email" placeholder="Enter Email here" required>
 					
 					<label for="password">Password:</label>
 					<input type="password" class="input" name="password" placeholder="Enter password here" required>

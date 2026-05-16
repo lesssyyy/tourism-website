@@ -53,7 +53,16 @@
 			
 			<div class="para">
 				<!--dummy description---->
-				Lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet 
+
+Welcome to our Tourism Management System, your trusted partner in discovering unforgettable travel experiences. We are dedicated to helping travelers explore the beauty of destinations across the Philippines, from breathtaking beaches and scenic mountains to rich cultural heritage sites.
+
+Our platform is designed to make travel planning simple, convenient, and enjoyable. Whether you're looking for a relaxing getaway, an adventurous tour, or a cultural journey, we offer carefully curated tour packages to suit every traveler’s needs and budget.
+
+We aim to connect travelers with reliable services, providing detailed information, affordable pricing, and a smooth booking experience. Our goal is to promote tourism while supporting local communities and showcasing the natural and cultural wonders of each destination.
+
+At the heart of our system is a commitment to quality, accessibility, and customer satisfaction. We believe that every journey should be memorable, and we are here to help make that happen.
+
+Start your adventure with us today.
 				
 			</div>
 			
